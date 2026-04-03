@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz app</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .main {
+      text-align: center;
+      background-color: #ffffff;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+      width: 90%;
+      max-width: 500px;
+    }
+
+    form table {
+      margin: 0 auto;
+    }
+
+    form td {
+      padding: 10px;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+
+    input[type="submit"] {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      text-align: center;
+
+    }
+
+    input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+
+    table tr td:first-child {
+      text-align: right;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="main">
+    <h1>Welcome to Quiz</h1>
+    <div class="Quiz">
+    </div>
+    <h2 id="que">Select language</h2>
+    <form action="select.html">
+      <table>
+        <tr>
+          <td>Enter full name :</td>
+          <td><input type="text" name="name" id="name" placeholder="enter full name" required></td>
+        </tr>
+        <tr>
+          <td>Enter email :</td>
+          <td><input type="text" id="mail" placeholder="enter email" required></td>
+        </tr>
+        <td>Enter Password :</td>
+        <td><input type="password" name="password" id="password" placeholder="enter password" required></td>
+        </tr>
+        <tr>
+          <td><input type="submit" value="submit" onclick="sub()"></td>
+        </tr>
+      </table>
+
+    </form>
+  </div>
+  <script>
+    function sub() {
+      var msg = "";
+      var name = document.getElementById('name').value;
+      var maill = document.getElementById('mail').value;
+      var password = document.getElementById('password').value;
+
+      // name validation
+      var name_pattern = /^[a-zA-Z\s]+$/;
+      if (name_pattern.test(name)) {
+
+      }
+      else {
+        msg += "enter valid name \n";
+      }
+
+      // mail validation
+      var pattern = /^[a-z0-9\+_\-]+(\.[a-z0-9\+_\-]+)*@([a-z0-9\-]+\.)+[a-z]{2,6}$/i;
+      if (pattern.test(maill)) {
+
+      } else {
+        msg += "enter valid Email \n";
+      }
+
+      // password validation
+      var pattern = /^[a-zA-Z0-9\s]+$/;
+      if (pattern.test(password)) {
+
+      } else {
+        msg += "enter valid password \n";
+      }
+
+      if (msg == "") {
+      }
+      else {
+        alert(msg);
+      }
+    }
+  </script>
+</body>
+
+</html>

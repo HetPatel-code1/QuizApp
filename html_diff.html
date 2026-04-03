@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main">
+        <h1>Welcome to Quiz</h1>
+        <div class="Quiz">
+        </div>
+        <h2 id="que">Select Difficulty Level</h2>
+        <div id="ans-but">
+            <button class="btn" onclick="fun('easy')" >Easy</button>
+            <button class="btn" onclick="fun('medium')" >Medium</button>
+            <button class="btn" onclick="fun('hard')" >Hard</button>
+        </div>
+    </div>
+    <script>
+        function fun(language) {
+            if (language === 'easy') {
+                window.location.href = "html_easy.html";
+            } else if (language === 'medium') {
+                window.location.href = "html_medium.html";
+            }
+            else if (language === 'hard') {
+                window.location.href = "html_hard.html";
+            }else {
+                window.alert("Select subject");
+            }
+        }
+    </script>
+</body>
+
+</html>

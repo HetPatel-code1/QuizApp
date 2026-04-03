@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main">
+        <h1>Welcome to Quiz</h1>
+        <div class="Quiz">
+        </div>
+        <h2 id="que">Select language</h2>
+        <div id="ans-but">
+            <button class="btn" onclick="fun('html')" id="html">HTML</button>
+            <button class="btn" onclick="fun('java')" id="java">Java</button>
+            <button class="btn" onclick="fun('js')" id="java">Java Script</button>
+        </div>
+    </div>
+    <script>
+        function fun(language) {
+            if (language === 'java') {
+                window.location.href = "java_diff.html";
+            } else if (language === 'html') {
+                window.location.href = "html_diff.html";
+            } else if (language === 'js'){
+                window.location.href = "js_diff.html";
+            }
+        }
+    </script>
+</body>
+
+</html>
